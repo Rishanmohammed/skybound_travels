@@ -1,0 +1,26 @@
+/* About page only: spacing, alignment and readability. */
+.about-page { padding-block: 12px 64px; }
+.about-page .crumb { margin-block: 16px 32px; }
+.about-page > header { max-width: 760px; margin: 0 0 32px; }
+.about-page > header h1 { font-size: clamp(2rem, 4.5vw, 3.5rem); line-height: 1.12; text-wrap: initial; }
+.about-page > header > p:last-child { margin: 16px 0 0; font-size: 1rem; line-height: 1.75; }
+.about-page .about-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 32px; margin-top: 0; align-items: start; }
+.about-page .about-grid > div { padding: 32px; border: 1px solid var(--line); border-radius: 8px; background: #fffdfa; }
+.about-page .about-grid h2 { font-size: clamp(1.3rem, 2.4vw, 1.65rem); line-height: 1.25; text-wrap: initial; }
+.about-page .about-grid p { margin: 12px 0 0; line-height: 1.75; }
+.about-page .about-grid > div p + h2 { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+.about-page .quote { padding: 32px; min-width: 0; border-radius: 8px; }
+.about-page .quote address { margin: 8px 0 24px; font-style: normal; line-height: 1.75; }
+.about-page .quote p { margin-top: 16px; }
+.about-page .quote a { overflow-wrap: anywhere; }
+.about-page .about-cta { display: flex; justify-content: center; width: 100%; margin-top: 24px; text-align: center; }
+.about-page .quote .quote-note { margin-top: 12px; }
+@media (max-width: 800px) {
+  .about-page .about-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
+@media (max-width: 480px) {
+  .about-page { padding-block: 8px 40px; }
+  .about-page .crumb { margin-bottom: 24px; }
+  .about-page > header { margin-bottom: 24px; }
+  .about-page .about-grid > div, .about-page .quote { padding: 20px; }
+}
